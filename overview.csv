@@ -1,0 +1,2 @@
+total_orders,completed_orders,cancelled_orders,completion_rate_pct,cancellation_rate_pct,avg_delivery_minutes
+5000,4381,619,87.62,12.38,43.94

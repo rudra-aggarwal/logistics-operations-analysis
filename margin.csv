@@ -1,0 +1,10 @@
+city,vehicle_type,completed_orders,total_revenue,total_driver_payout,total_fuel_cost,contribution_margin,contribution_margin_pct
+Bangalore,Two Wheeler,983,128935.77,70695.58,13655.46,44584.73,34.58
+Mumbai,Two Wheeler,885,117315.11,64477.91,12422.97,40414.23,34.45
+Delhi,Two Wheeler,694,93531.97,51314.12,10062.36,32155.49,34.38
+Bangalore,Three Wheeler,459,65593.81,36057.22,9562.16,19974.43,30.45
+Mumbai,Three Wheeler,424,63739.17,35164.41,9706.32,18868.44,29.6
+Delhi,Three Wheeler,288,44538.94,24604.77,6866.3,13067.87,29.34
+Bangalore,Tata Ace,262,43056.37,23744.54,8860.8,10451.03,24.27
+Mumbai,Tata Ace,217,35962.8,19842.41,7367.88,8752.51,24.34
+Delhi,Tata Ace,169,28778.62,15858.82,6086.6,6833.2,23.74
